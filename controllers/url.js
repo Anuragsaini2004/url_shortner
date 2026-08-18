@@ -16,6 +16,7 @@ async function handlegenerateNewShortUrl(req,res){
         shortId:ShortId,
         redirectId:body.url,
         visitHistory:[],
+        CreatedBy:req.user._id,
 
     })
     return res.render("home",{
